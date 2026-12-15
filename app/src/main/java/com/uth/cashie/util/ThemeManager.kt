@@ -1,63 +1,58 @@
 package com.uth.cashie.util
 
-import android.app.Activity
 import android.content.Context
 import android.content.SharedPreferences
-import android.content.res.ColorStateList
 import android.content.res.Configuration
-import android.graphics.Color
-import android.graphics.drawable.GradientDrawable
-import android.view.View
-import android.widget.ImageButton
-import android.widget.TextView
-import androidx.core.view.WindowCompat
-import com.google.android.material.appbar.AppBarLayout
-import com.google.android.material.button.MaterialButton
-import com.google.android.material.textfield.TextInputLayout
+import android.graphics.Color as AndroidColor
+import androidx.compose.runtime.State
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.graphics.Color
 import java.util.Locale
 
 /**
- * Quản lý màu chủ đề và ngôn ngữ của app.
+ * Quản lý màu chủ đạo & ngôn ngữ (thuần Kotlin + Compose State).
  */
 object ThemeManager {
 
-    private const val PREF_NAME    = "cashie_theme"
-    private const val KEY_COLOR    = "theme_color"
+    private const val PREFS_NAME = "cashie_theme"
+    private const val KEY_THEME_COLOR = "theme_color"
     private const val KEY_LANGUAGE = "language"
-    const val DEFAULT_COLOR        = "#10B981" // Emerald fintech mặc định
-    const val DEFAULT_LANGUAGE     = "vi"
 
-    /** Bảng 6 màu fintech hiện đại — mọi màu đều đảm bảo độ tương phản cao với chữ trắng */
+    const val DEFAULT_COLOR = "#10B981"
+    const val DEFAULT_LANGUAGE = "vi"
+
     val THEME_COLORS = listOf(
-        "#10B981", // Emerald Green
+        "#10B981", // Emerald (mặc định)
         "#2563EB", // Ocean Blue
         "#4F46E5", // Royal Indigo
         "#F59E0B", // Warm Amber
         "#E11D48", // Modern Rose
-        "#1E293B", // Obsidian Slate
+        "#1E293B"  // Obsidian Slate
     )
 
-    private lateinit var prefs: SharedPreferences
+    private var prefs: SharedPreferences? = null
+
+    private val _themeColorState = mutableStateOf(DEFAULT_COLOR)
+    val themeColorState: State<String> get() = _themeColorState
+
+    private val _languageState = mutableStateOf(DEFAULT_LANGUAGE)
+    val languageState: State<String> get() = _languageState
 
     fun init(context: Context) {
-        prefs = context.applicationContext
-            .getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE)
-        // Migrate các màu cũ không còn hỗ trợ (như #F5F5F5 làm mất tương phản chữ trắng)
-        val saved = prefs.getString(KEY_COLOR, DEFAULT_COLOR) ?: DEFAULT_COLOR
-        if (saved.equals("#F5F5F5", ignoreCase = true) || saved.equals("#22CC00", ignoreCase = true)) {
-            prefs.edit().putString(KEY_COLOR, DEFAULT_COLOR).apply()
+        val p = context.applicationContext.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        prefs = p
+        var saved = p.getString(KEY_THEME_COLOR, DEFAULT_COLOR) ?: DEFAULT_COLOR
+        if (saved == "#F5F5F5" || saved == "#22CC00") {
+            saved = DEFAULT_COLOR
+            p.edit().putString(KEY_THEME_COLOR, saved).apply()
         }
-    }
-
-    private fun getPrefs(context: Context): SharedPreferences {
-        if (!::prefs.isInitialized) {
-            prefs = context.getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE)
-        }
-        return prefs
+        _themeColorState.value = saved
+        _languageState.value = p.getString(KEY_LANGUAGE, DEFAULT_LANGUAGE) ?: DEFAULT_LANGUAGE
     }
 
     fun wrapContext(context: Context): Context {
-        val lang = getPrefs(context).getString(KEY_LANGUAGE, DEFAULT_LANGUAGE) ?: DEFAULT_LANGUAGE
+        val lang = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+            .getString(KEY_LANGUAGE, DEFAULT_LANGUAGE) ?: DEFAULT_LANGUAGE
         val locale = Locale(lang)
         Locale.setDefault(locale)
         val config = Configuration(context.resources.configuration)
@@ -65,152 +60,55 @@ object ThemeManager {
         return context.createConfigurationContext(config)
     }
 
-    // ── Màu ──────────────────────────────────────────────────────────────────
-
-    fun getThemeColor(): String =
-        prefs.getString(KEY_COLOR, DEFAULT_COLOR) ?: DEFAULT_COLOR
+    fun getThemeColor(): String = _themeColorState.value
 
     fun setThemeColor(hexColor: String) {
-        prefs.edit().putString(KEY_COLOR, hexColor).apply()
+        val safe = if (hexColor.isBlank()) DEFAULT_COLOR else hexColor
+        _themeColorState.value = safe
+        prefs?.edit()?.putString(KEY_THEME_COLOR, safe)?.apply()
     }
 
-    fun getThemeColorInt(): Int = runCatching {
-        Color.parseColor(getThemeColor())
-    }.getOrDefault(Color.parseColor(DEFAULT_COLOR))
-
-    fun getContainerColor(): Int {
-        val base = getThemeColorInt()
-        return Color.argb(30, Color.red(base), Color.green(base), Color.blue(base))
-    }
-
-    fun getSolidContainerColor(): Int {
-        val base = getThemeColorInt()
-        val alpha = 0.12f
-        return Color.rgb(
-            (Color.red(base) * alpha + 255 * (1 - alpha)).toInt().coerceIn(0, 255),
-            (Color.green(base) * alpha + 255 * (1 - alpha)).toInt().coerceIn(0, 255),
-            (Color.blue(base) * alpha + 255 * (1 - alpha)).toInt().coerceIn(0, 255)
-        )
-    }
-
-    fun getOnThemeColor(): Int =
-        if (isColorLight(getThemeColorInt())) Color.parseColor("#111827") else Color.WHITE
-
-    fun getDarkColor(): Int {
-        val base = getThemeColorInt()
-        val factor = 0.72f
-        return Color.rgb(
-            (Color.red(base) * factor).toInt().coerceIn(0, 255),
-            (Color.green(base) * factor).toInt().coerceIn(0, 255),
-            (Color.blue(base) * factor).toInt().coerceIn(0, 255)
-        )
-    }
-
-    private fun getLightColor(): Int {
-        val base = getThemeColorInt()
-        val factor = 1.18f
-        return Color.rgb(
-            (Color.red(base) * factor).toInt().coerceIn(0, 255),
-            (Color.green(base) * factor).toInt().coerceIn(0, 255),
-            (Color.blue(base) * factor).toInt().coerceIn(0, 255)
-        )
-    }
-
-    // ── Ngôn ngữ ─────────────────────────────────────────────────────────────
-
-    fun getLanguage(): String =
-        prefs.getString(KEY_LANGUAGE, DEFAULT_LANGUAGE) ?: DEFAULT_LANGUAGE
+    fun getLanguage(): String = _languageState.value
 
     fun setLanguage(lang: String) {
-        prefs.edit().putString(KEY_LANGUAGE, lang).apply()
+        val safe = if (lang == "en") "en" else "vi"
+        _languageState.value = safe
+        prefs?.edit()?.putString(KEY_LANGUAGE, safe)?.apply()
     }
 
-    // ── Apply lên View ────────────────────────────────────────────────────────
+    fun parseColorInt(hex: String, fallback: Int = AndroidColor.parseColor(DEFAULT_COLOR)): Int =
+        runCatching { AndroidColor.parseColor(hex) }.getOrDefault(fallback)
 
-    fun applyLightStatusBar(activity: Activity, color: Int = Color.WHITE) {
-        activity.window.statusBarColor = color
-        WindowCompat.getInsetsController(activity.window, activity.window.decorView)
-            .isAppearanceLightStatusBars = isColorLight(color)
-    }
+    fun parseComposeColor(hex: String, fallback: Color = Color(0xFF10B981)): Color =
+        runCatching { Color(AndroidColor.parseColor(hex)) }.getOrDefault(fallback)
 
-    fun applyToAppBar(appBar: AppBarLayout) {
-        appBar.setBackgroundColor(getThemeColorInt())
-    }
+    fun getThemeColorInt(): Int = parseColorInt(getThemeColor())
 
-    fun applyThemeToWindow(
-        activity: Activity,
-        appBar: AppBarLayout,
-        toolbarTitle: TextView? = null,
-        toolbarBack: ImageButton? = null
-    ) {
-        val color = getThemeColorInt()
-        appBar.setBackgroundColor(color)
-        activity.window.statusBarColor = color
+    fun getThemeComposeColor(): Color = parseComposeColor(getThemeColor())
 
-        val isLight = isColorLight(color)
-        WindowCompat.getInsetsController(activity.window, activity.window.decorView)
-            .isAppearanceLightStatusBars = isLight
+    fun getDarkComposeColor(base: Color = getThemeComposeColor()): Color = Color(
+        red = (base.red * 0.72f).coerceIn(0f, 1f),
+        green = (base.green * 0.72f).coerceIn(0f, 1f),
+        blue = (base.blue * 0.72f).coerceIn(0f, 1f),
+        alpha = 1f
+    )
 
-        val onColor = if (isLight) Color.parseColor("#111827") else Color.WHITE
-        toolbarTitle?.setTextColor(onColor)
-        toolbarBack?.setColorFilter(onColor)
-    }
+    fun getLightComposeColor(base: Color = getThemeComposeColor()): Color = Color(
+        red = (base.red * 1.18f).coerceIn(0f, 1f),
+        green = (base.green * 1.18f).coerceIn(0f, 1f),
+        blue = (base.blue * 1.18f).coerceIn(0f, 1f),
+        alpha = 1f
+    )
 
-    private fun isColorLight(color: Int): Boolean {
-        val r = Color.red(color) / 255.0
-        val g = Color.green(color) / 255.0
-        val b = Color.blue(color) / 255.0
-        val luminance = 0.2126 * r + 0.7152 * g + 0.0722 * b
-        return luminance > 0.55
-    }
+    fun getSolidContainerColor(base: Color = getThemeComposeColor()): Color = Color(
+        red = base.red * 0.12f + 0.88f,
+        green = base.green * 0.12f + 0.88f,
+        blue = base.blue * 0.12f + 0.88f,
+        alpha = 1f
+    )
 
-    fun applyToTextInput(til: TextInputLayout) {
-        val colorInt = getThemeColorInt()
-        val colorList = ColorStateList.valueOf(colorInt)
-        val strokeStateList = ColorStateList(
-            arrayOf(
-                intArrayOf(android.R.attr.state_focused),
-                intArrayOf(-android.R.attr.state_focused)
-            ),
-            intArrayOf(colorInt, Color.parseColor("#D1D5DB"))
-        )
-        til.setBoxStrokeColorStateList(strokeStateList)
-        til.hintTextColor = colorList
-        til.defaultHintTextColor = ColorStateList(
-            arrayOf(
-                intArrayOf(android.R.attr.state_focused),
-                intArrayOf()
-            ),
-            intArrayOf(colorInt, Color.parseColor("#6B7280"))
-        )
-    }
-
-    fun applyToButton(button: View) {
-        val colorInt = getThemeColorInt()
-        val colorList = ColorStateList.valueOf(colorInt)
-        val bg = GradientDrawable().apply {
-            shape = GradientDrawable.RECTANGLE
-            setColor(colorInt)
-            cornerRadius = 14f * button.resources.displayMetrics.density
-        }
-        button.background = bg
-        if (button is MaterialButton) {
-            button.backgroundTintList = colorList
-        } else if (button is android.widget.Button) {
-            button.backgroundTintList = colorList
-        }
-    }
-
-    fun applyToGradientCard(view: View) {
-        val dark  = getDarkColor()
-        val main  = getThemeColorInt()
-        val light = getLightColor()
-        val grad = GradientDrawable(
-            GradientDrawable.Orientation.TL_BR,
-            intArrayOf(dark, main, light)
-        ).apply {
-            cornerRadius = 24f * view.resources.displayMetrics.density
-        }
-        view.background = grad
+    fun getOnThemeComposeColor(base: Color = getThemeComposeColor()): Color {
+        val lum = 0.299f * base.red + 0.587f * base.green + 0.114f * base.blue
+        return if (lum > 0.55f) Color(0xFF111827) else Color.White
     }
 }

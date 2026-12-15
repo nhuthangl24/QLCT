@@ -19,10 +19,8 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        maven { url = uri("https://jitpack.io") }
     }
 }
 
-rootProject.name = "Cashie"
+rootProject.name = "QLCT"
 include(":app")
- 

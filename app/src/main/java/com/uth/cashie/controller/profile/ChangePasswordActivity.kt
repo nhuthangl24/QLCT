@@ -2,85 +2,58 @@ package com.uth.cashie.controller.profile
 
 import android.os.Bundle
 import android.widget.Toast
+import androidx.activity.compose.setContent
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.lifecycle.lifecycleScope
 import com.google.firebase.auth.FirebaseAuthInvalidCredentialsException
-import com.uth.cashie.R
 import com.uth.cashie.controller.BaseActivity
-import com.uth.cashie.databinding.ActivityChangePasswordBinding
 import com.uth.cashie.model.repository.AuthRepository
-import com.uth.cashie.util.ThemeManager
+import com.uth.cashie.util.AppStrings
+import com.uth.cashie.view.screen.ChangePasswordScreen
+import com.uth.cashie.view.theme.CashieTheme
 import kotlinx.coroutines.launch
 
+/**
+ * Controller đổi mật khẩu tài khoản Firebase Auth.
+ */
 class ChangePasswordActivity : BaseActivity() {
 
-    private lateinit var binding: ActivityChangePasswordBinding
+    private var serverError by mutableStateOf<String?>(null)
+    private var isSaving by mutableStateOf(false)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        binding = ActivityChangePasswordBinding.inflate(layoutInflater)
-        setContentView(binding.root)
 
-        applyTheme()
-        binding.btnBack.setOnClickListener { finish() }
-        binding.btnChangePassword.setOnClickListener { attemptChangePassword() }
+        setContent {
+            CashieTheme {
+                ChangePasswordScreen(
+                    currentPwServerError = serverError,
+                    isSaving = isSaving,
+                    onBack = { finish() },
+                    onClearServerError = { serverError = null },
+                    onSubmit = { current, newPw -> changePassword(current, newPw) }
+                )
+            }
+        }
     }
 
-    override fun onResume() {
-        super.onResume()
-        applyTheme()
-    }
-
-    private fun applyTheme() {
-        ThemeManager.applyThemeToWindow(this, binding.appBarLayout,
-            binding.tvToolbarTitle, binding.btnBack)
-        ThemeManager.applyToButton(binding.btnChangePassword)
-        ThemeManager.applyToTextInput(binding.tilCurrentPassword)
-        ThemeManager.applyToTextInput(binding.tilNewPassword)
-        ThemeManager.applyToTextInput(binding.tilConfirmNewPassword)
-    }
-
-    private fun attemptChangePassword() {
-        val current = binding.etCurrentPassword.text?.toString() ?: ""
-        val newPw   = binding.etNewPassword.text?.toString() ?: ""
-        val confirm = binding.etConfirmNewPassword.text?.toString() ?: ""
-
-        binding.tilCurrentPassword.error    = null
-        binding.tilNewPassword.error        = null
-        binding.tilConfirmNewPassword.error = null
-
-        if (current.isEmpty()) {
-            binding.tilCurrentPassword.error = getString(R.string.error_current_password_empty)
-            return
-        }
-        if (newPw.length < 6) {
-            binding.tilNewPassword.error = getString(R.string.error_password_too_short)
-            return
-        }
-        if (newPw != confirm) {
-            binding.tilConfirmNewPassword.error = getString(R.string.error_password_mismatch)
-            return
-        }
-
-        binding.btnChangePassword.isEnabled = false
+    private fun changePassword(current: String, newPw: String) {
+        val strings = AppStrings.currentNonComposable()
+        isSaving = true
+        serverError = null
         lifecycleScope.launch {
             try {
                 AuthRepository.changePassword(current, newPw)
-                Toast.makeText(
-                    this@ChangePasswordActivity,
-                    getString(R.string.toast_password_changed),
-                    Toast.LENGTH_SHORT
-                ).show()
+                Toast.makeText(this@ChangePasswordActivity, strings.toastPwChanged, Toast.LENGTH_SHORT).show()
                 finish()
-            } catch (e: FirebaseAuthInvalidCredentialsException) {
-                binding.tilCurrentPassword.error = getString(R.string.error_wrong_password)
+            } catch (_: FirebaseAuthInvalidCredentialsException) {
+                serverError = strings.errWrongPw
             } catch (e: Exception) {
-                Toast.makeText(
-                    this@ChangePasswordActivity,
-                    "Lỗi đổi mật khẩu: ${e.localizedMessage}",
-                    Toast.LENGTH_SHORT
-                ).show()
+                Toast.makeText(this@ChangePasswordActivity, "Lỗi đổi mật khẩu: ${e.localizedMessage}", Toast.LENGTH_LONG).show()
             } finally {
-                binding.btnChangePassword.isEnabled = true
+                isSaving = false
             }
         }
     }

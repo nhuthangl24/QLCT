@@ -1,26 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!-- Quyền Internet cho Firebase Auth & Cloud Firestore -->
     <uses-permission android:name="android.permission.INTERNET" />
     <!-- Quyền đọc ảnh từ bộ nhớ (dùng cho avatar) -->
     <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
     <!-- Fallback cho Android 12 trở xuống -->
-    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
         android:maxSdkVersion="32" />
 
     <application
         android:name=".CashieApp"
         android:allowBackup="true"
-        android:dataExtractionRules="@xml/data_extraction_rules"
-        android:fullBackupContent="@xml/backup_rules"
+        android:enableOnBackInvokedCallback="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="@string/app_name"
+        android:label="QLCT"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Cashie"
-        android:enableOnBackInvokedCallback="true">
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity
             android:name=".controller.SplashActivity"
@@ -37,60 +35,44 @@
 
         <activity
             android:name=".controller.auth.RegisterActivity"
-            android:exported="false"
-            android:label="@string/register_title"
-            android:theme="@style/Theme.Cashie" />
+            android:exported="false" />
 
         <activity
             android:name=".controller.auth.SetupActivity"
-            android:exported="false"
-            android:label="@string/setup_title"
-            android:theme="@style/Theme.Cashie" />
+            android:exported="false" />
 
         <activity
             android:name=".controller.transaction.MainActivity"
             android:exported="false" />
 
         <activity
-            android:name=".controller.profile.ProfileActivity"
+            android:name=".controller.transaction.AddTransactionActivity"
             android:exported="false"
-            android:label="@string/profile_title"
-            android:theme="@style/Theme.Cashie" />
-
-        <activity
-            android:name=".controller.profile.EditProfileActivity"
-            android:exported="false"
-            android:label="@string/edit_profile_title"
-            android:theme="@style/Theme.Cashie" />
-
-        <activity
-            android:name=".controller.profile.ChangePasswordActivity"
-            android:exported="false"
-            android:label="@string/change_password_title"
-            android:theme="@style/Theme.Cashie" />
+            android:windowSoftInputMode="adjustResize" />
 
         <activity
             android:name=".controller.stats.StatsActivity"
-            android:exported="false"
-            android:label="@string/stats_title"
-            android:theme="@style/Theme.Cashie" />
+            android:exported="false" />
 
         <activity
             android:name=".controller.category.CategoryMainActivity"
             android:exported="false" />
 
         <activity
-            android:name=".controller.transaction.AddTransactionActivity"
-            android:exported="false"
-            android:label="@string/add_transaction_title"
-            android:windowSoftInputMode="adjustResize"
-            android:theme="@style/Theme.Cashie" />
+            android:name=".controller.profile.ProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".controller.profile.EditProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".controller.profile.ChangePasswordActivity"
+            android:exported="false" />
 
         <activity
             android:name=".controller.profile.AboutActivity"
-            android:exported="false"
-            android:label="@string/about_title"
-            android:theme="@style/Theme.Cashie" />
+            android:exported="false" />
 
     </application>
 
