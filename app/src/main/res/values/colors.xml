@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== MÀU CỦA APP (MODERN FINTECH PALETTE) ===== -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF4F46E5</color>
+    <color name="purple_700">#FF3730A3</color>
+    <color name="teal_200">#FF2DD4BF</color>
+    <color name="teal_700">#FF0F766E</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ===== MÀU NỀN & GIAO DIỆN ===== -->
+    <color name="bg_screen">#F5F7FA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_subtle">#F1F5F9</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="card_stroke">#ECEFF3</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!-- ===== MÀU CHỦ ĐẠO (EMERALD MẶC ĐỊNH) ===== -->
+    <color name="green_primary">#10B981</color>
+    <color name="green_dark">#059669</color>
+    <color name="green_accessible">#047857</color>
+    <color name="green_mid">#34D399</color>
+    <color name="green_light">#6EE7B7</color>
+    <color name="green_container">#ECFDF5</color>
+
+    <!-- ===== MÀU THU NHẬP / CHI PHÍ ===== -->
+    <color name="income_text">#10B981</color>
+    <color name="income_green">#10B981</color>
+    <color name="expense_text">#EF4444</color>
+    <color name="expense_red">#EF4444</color>
+    <color name="expense_container">#FEF2F2</color>
+
+    <!-- ===== MÀU NỀN CHO CÁC THÀNH PHẦN KHÁC ===== -->
+    <color name="bg_arrow_circle">#2EFFFFFF</color>
+
+    <!-- ===== CÁC MÀU CHO DANH MỤC (Category) ===== -->
+    <color name="red">#EF4444</color>
+    <color name="cyan">#06B6D4</color>
+    <color name="orange">#F97316</color>
+    <color name="purple">#8B5CF6</color>
+    <color name="blue">#3B82F6</color>
+    <color name="pink">#EC4899</color>
+    <color name="green">#10B981</color>
+    <color name="yellow">#EAB308</color>
+    <color name="gray">#64748B</color>
+</resources>

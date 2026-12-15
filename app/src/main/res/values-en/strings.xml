@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Cashie</string>
+
+    <!-- Balance card -->
+    <string name="label_current_balance">Current Balance</string>
+    <string name="label_income">Income</string>
+    <string name="label_expense">Expense</string>
+    <string name="symbol_arrow_up">↑</string>
+    <string name="symbol_arrow_down">↓</string>
+
+    <!-- Filter chips -->
+    <string name="filter_all">All</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_prev_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_account">Account</string>
+    <string name="cd_add_transaction">Add transaction</string>
+    <string name="cd_back">Go back</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_stats">Statistics</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Month/year display format -->
+    <string name="month_year_format">%1$s %2$d</string>
+
+    <!-- ====== Login Screen ====== -->
+    <string name="login_remember">Remember me</string>
+    <string name="btn_login">Log in</string>
+    <string name="login_register_prompt">Don\'t have an account? Sign up</string>
+
+    <!-- ====== Register Screen ====== -->
+    <string name="register_title">Create Account</string>
+    <string name="register_app_tagline">Smart personal finance</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="btn_register">Register</string>
+    <string name="register_already_have_account">Already have an account? </string>
+    <string name="register_login_link">Log in</string>
+
+    <!-- ====== Setup Screen ====== -->
+    <string name="setup_title">Account Setup</string>
+    <string name="setup_welcome">Welcome!</string>
+    <string name="setup_description">Let\'s set up your account</string>
+    <string name="setup_currency_section">Currency</string>
+    <string name="setup_currency_vnd">VND — Vietnamese Dong</string>
+    <string name="setup_currency_usd">USD — US Dollar</string>
+    <string name="setup_balance_section">Initial Balance</string>
+    <string name="setup_balance_hint">Enter your current balance</string>
+    <string name="setup_balance_note">You can change this later in Settings</string>
+    <string name="setup_suffix_vnd">đ</string>
+    <string name="setup_suffix_usd">$</string>
+    <string name="btn_start_using">Get Started</string>
+
+    <!-- ====== Profile Screen ====== -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_name">User Name</string>
+    <string name="profile_username">username</string>
+    <string name="profile_currency_badge">VND</string>
+    <string name="profile_stat_income_label">Income</string>
+    <string name="profile_stat_expense_label">Expense</string>
+    <string name="profile_stat_transactions_label">Transactions</string>
+    <string name="profile_stat_income_value">0đ</string>
+    <string name="profile_stat_expense_value">0đ</string>
+    <string name="profile_stat_transactions_value">0</string>
+    <string name="profile_menu_edit_info">Edit Profile</string>
+    <string name="profile_menu_change_password">Change Password</string>
+    <string name="profile_menu_currency">Currency</string>
+    <string name="profile_menu_converter">Transfer Between Wallets</string>
+    <string name="transfer_label_from">From</string>
+    <string name="transfer_label_to">To</string>
+    <string name="transfer_hint_amount">Transfer amount</string>
+    <string name="transfer_success">Transfer successful</string>
+    <string name="transfer_error_amount">Please enter a valid amount</string>
+    <string name="transfer_error_insufficient">Insufficient balance</string>
+    <string name="profile_menu_stats">Personal Stats</string>
+    <string name="profile_menu_stats_soon">Coming soon</string>
+    <string name="profile_menu_logout">Log out</string>
+    <string name="btn_edit">Edit</string>
+    <string name="cd_edit_profile">Edit profile</string>
+    <string name="cd_avatar">Avatar</string>
+
+    <!-- ====== Edit Profile Screen ====== -->
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="edit_profile_change_photo">Change Photo</string>
+    <string name="edit_hint_full_name">Full name</string>
+    <string name="edit_hint_username">Username</string>
+    <string name="edit_username_readonly_note">Username cannot be changed</string>
+    <string name="edit_hint_email">Email</string>
+    <string name="edit_section_currency">Currency</string>
+    <string name="btn_save_changes">Save Changes</string>
+    <string name="toast_saved">Changes saved</string>
+    <string name="cd_camera">Change avatar</string>
+
+    <!-- Month abbreviations (for charts) -->
+    <string-array name="months_abbr">
+        <item>Jan</item>
+        <item>Feb</item>
+        <item>Mar</item>
+        <item>Apr</item>
+        <item>May</item>
+        <item>Jun</item>
+        <item>Jul</item>
+        <item>Aug</item>
+        <item>Sep</item>
+        <item>Oct</item>
+        <item>Nov</item>
+        <item>Dec</item>
+    </string-array>
+
+    <!-- Month names -->
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <!-- ====== Navigation Menu Dialog ====== -->
+    <string name="menu_title">Navigation</string>
+    <string name="menu_transactions">Manage Transactions</string>
+    <string name="menu_categories">Manage Categories</string>
+    <string name="menu_stats">Statistics</string>
+    <string name="menu_profile">Profile</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_about">About</string>
+    <string name="cd_menu">Open navigation menu</string>
+
+    <!-- Stats screen -->
+    <string name="stats_title">Statistics &amp; Reports</string>
+    <string name="stats_expense_by_category">Expense by category</string>
+    <string name="stats_income_by_category">Income by category</string>
+    <string name="stats_weekly_trend">Weekly trend</string>
+    <string name="stats_monthly_summary">Monthly summary</string>
+    <string name="stats_highest_expense">Highest expense</string>
+    <string name="stats_total_transactions">Total transactions</string>
+    <string name="stats_avg_daily_expense">Avg. daily expense</string>
+    <string name="stats_no_data">No data</string>
+    <string name="stats_no_data_short">N/A</string>
+    <string name="stats_no_data_to_export">No data to export</string>
+    <string name="stats_monthly_bar_title">Income / Expense by Month</string>
+    <string name="stats_quarterly_title">Expense by Quarter</string>
+    <string name="stats_quarterly_subtitle">Expense share across 4 quarters</string>
+    <string name="stats_q1">Q1</string>
+    <string name="stats_q2">Q2</string>
+    <string name="stats_q3">Q3</string>
+    <string name="stats_q4">Q4</string>
+    <string name="stats_export_pdf">📄 Export PDF</string>
+    <string name="stats_export_csv">📊 Export CSV</string>
+    <string name="stats_vs_last_month">vs last month</string>
+    <string name="stats_all_year">All year</string>
+    <string name="stats_export_saved">✅ Saved: %1$s (Downloads)</string>
+    <string name="stats_export_pdf_failed">❌ Export PDF failed</string>
+    <string name="stats_export_csv_failed">❌ Export CSV failed</string>
+    <string name="stats_share_report">Share report</string>
+    <string name="toast_permission_granted">✅ Permission granted!</string>
+    <string name="toast_permission_denied">⚠️ Please grant permission to export files!</string>
+
+    <!-- ====== Category Screen ====== -->
+    <string name="add_category_title">Add Category</string>
+    <string name="confirm_delete_category_title">Delete Category</string>
+    <string name="confirm_delete_category_msg">Are you sure you want to delete the category \"%s\"?</string>
+    <string name="toast_cannot_delete_default_category">This is a default category and cannot be deleted</string>
+
+    <!-- ====== Add / Edit Transaction ====== -->
+    <string name="add_transaction_title">Add Transaction</string>
+    <string name="edit_transaction_title">Edit Transaction</string>
+    <string name="label_transaction_type">Transaction Type</string>
+    <string name="label_amount">Amount *</string>
+    <string name="label_category">Category *</string>
+    <string name="label_date">Transaction Date</string>
+    <string name="label_wallet">Wallet / Account</string>
+    <string name="label_note">Note / Description</string>
+    <string name="hint_note">Enter transaction description</string>
+    <string name="toggle_income">↑  Income</string>
+    <string name="toggle_expense">↓  Expense</string>
+    <string name="error_amount_empty">Please enter an amount</string>
+    <string name="error_category_empty">Please select a category</string>
+    <string name="toast_transaction_saved">Transaction saved</string>
+    <string name="toast_transaction_updated">Transaction updated</string>
+    <string name="toast_transaction_deleted">Transaction deleted</string>
+    <string name="wallet_cash">Cash</string>
+    <string name="btn_save_label">Save</string>
+
+    <!-- ====== Transaction Detail Sheet ====== -->
+    <string name="detail_title">Transaction Detail</string>
+    <string name="btn_edit_transaction">Edit</string>
+    <string name="btn_delete_transaction">Delete</string>
+    <string name="confirm_delete_title">Confirm Delete</string>
+    <string name="confirm_delete_msg">Are you sure you want to delete this transaction?</string>
+    <string name="btn_confirm">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="label_type_badge_income">Income</string>
+    <string name="label_type_badge_expense">Expense</string>
+    <string name="cd_close">Close</string>
+    <string name="label_detail_category">Category</string>
+    <string name="label_detail_date">Date</string>
+    <string name="label_detail_time">Time</string>
+    <string name="label_detail_note">Note</string>
+
+    <!-- ====== Month picker ====== -->
+    <string name="pick_month_title">Select Month</string>
+
+    <!-- ====== Edit Balance Dialog ====== -->
+    <string name="edit_balance_title">Edit Balance</string>
+    <string name="label_cash_balance">Cash</string>
+    <string name="label_account_balance">Bank Account</string>
+    <string name="hint_balance_amount">Enter amount (e.g. 5000000)</string>
+    <string name="hint_opening_balance">Opening Balance</string>
+    <string name="label_transactions_month">Transactions this month</string>
+    <string name="label_closing_balance">Closing Balance</string>
+    <string name="cd_edit_balance">Edit balance</string>
+    <string name="toast_balance_saved">Balance saved</string>
+
+    <!-- ====== Empty state ====== -->
+    <string name="empty_transactions">No transactions this month</string>
+
+    <!-- ====== About app ====== -->
+    <string name="about_title">About</string>
+    <string name="about_message">Version: 1.2.5\n\nPersonal finance management app\nHelps you track daily income and expenses\n\n© 2026 Mobile Group 11</string>
+
+    <!-- ====== Settings Screen ====== -->
+    <string name="setting_title">Settings</string>
+    <string name="setting_section_appearance">Appearance</string>
+    <string name="setting_theme_color">Theme Color</string>
+    <string name="setting_app_icon">App Icon</string>
+    <string name="setting_section_general">General</string>
+    <string name="setting_language">Language</string>
+    <string name="setting_language_vi">Vietnamese</string>
+    <string name="setting_language_en">English</string>
+    <string name="setting_section_account">Account</string>
+    <string name="setting_logout">Log out</string>
+    <string name="setting_logout_confirm_title">Log out?</string>
+    <string name="setting_logout_confirm_msg">Are you sure you want to log out?</string>
+    <string name="setting_logout_confirm_yes">Log out</string>
+    <string name="setting_logout_confirm_no">Cancel</string>
+    <string name="toast_theme_applied">Theme color applied</string>
+    <string name="toast_language_applied">Applying language…</string>
+    <string name="toast_icon_applied">App icon changed</string>
+    <string name="toast_login_success">Logged in successfully</string>
+    <string name="toast_error_save_settings">Failed to save settings, please try again</string>
+    <string name="setting_icon_default">Default</string>
+
+    <!-- Date labels -->
+    <string name="label_today">Today</string>
+    <string name="label_yesterday">Yesterday</string>
+
+    <!-- Edit Profile validation -->
+    <string name="error_full_name_empty">Please enter your full name</string>
+    <string name="error_current_password_empty">Please enter your current password</string>
+
+    <!-- Change password -->
+    <string name="change_password_title">Change Password</string>
+    <string name="hint_current_password">Current password</string>
+    <string name="hint_new_password">New password</string>
+    <string name="hint_confirm_new_password">Confirm new password</string>
+    <string name="btn_change_password">Change Password</string>
+    <string name="error_wrong_password">Current password is incorrect</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_password_too_short">Password must be at least 6 characters</string>
+    <string name="toast_password_changed">Password changed successfully</string>
+
+    <!-- ====== Add Transaction ====== -->
+    <string name="add_transaction_save">Save</string>
+    <string name="add_transaction_type_label">Transaction type</string>
+    <string name="add_transaction_type_expense">↓  Expense</string>
+    <string name="add_transaction_type_income">↑  Income</string>
+    <string name="add_transaction_amount_label">Amount *</string>
+    <string name="add_transaction_category_label">Category *</string>
+    <string name="cd_pick_date">Pick date</string>
+    <string name="add_transaction_date_label">Transaction date</string>
+    <string name="cd_wallet">Wallet</string>
+    <string name="add_transaction_wallet_label">Wallet / Account</string>
+    <string name="cd_pick_wallet">Pick wallet</string>
+    <string name="add_transaction_note_label">Notes</string>
+    <string name="add_transaction_note_hint">Add a note for this transaction…</string>
+    <string name="add_transaction_save_btn">Save transaction</string>
+
+    <!-- ====== Category ====== -->
+    <string name="cd_nav_menu">Navigation menu</string>
+    <string name="title_categories">Categories</string>
+    <string name="tab_expense">EXPENSES</string>
+    <string name="tab_income">INCOME</string>
+    <string name="cd_add_category">Add category</string>
+
+    <!-- ====== Add Category ====== -->
+    <string name="add_category_preview_name">Category name</string>
+    <string name="add_category_section_name">CATEGORY NAME</string>
+    <string name="add_category_name_hint">Enter category name</string>
+    <string name="add_category_section_type">CATEGORY TYPE</string>
+    <string name="category_type_expense">Expense</string>
+    <string name="category_type_income">Income</string>
+    <string name="add_category_section_icon">SELECT ICON</string>
+    <string name="add_category_section_color">SELECT COLOR</string>
+    <string name="add_category_save_btn">Save category</string>
+
+    <!-- ====== Navigation dialog ====== -->
+    <string name="nav_subtitle">Personal finance manager</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="cd_transactions">Transactions</string>
+    <string name="cd_categories">Categories</string>
+    <string name="cd_stats">Statistics</string>
+    <string name="cd_profile">Profile</string>
+    <string name="cd_settings">Settings</string>
+    <string name="nav_about">About</string>
+    <string name="cd_about">Info</string>
+
+    <!-- ====== About ====== -->
+    <string name="about_tagline">Smart personal finance manager</string>
+    <string name="about_badge">  📚  Mobile Development Project  </string>
+    <string name="about_section_course">Course Information</string>
+    <string name="about_label_subject">Subject</string>
+    <string name="about_value_subject">Mobile Application Development</string>
+    <string name="about_label_instructor">Instructor</string>
+    <string name="about_label_university">University</string>
+    <string name="about_value_university">UTH – Ho Chi Minh City University of Transport</string>
+    <string name="about_label_group">Group</string>
+    <string name="about_value_group">Group 11</string>
+    <string name="about_section_members">Group 11 Members</string>
+</resources>

@@ -1,0 +1,19 @@
+﻿uid,username,transactionId,date,type,categoryName,amount,walletName,note
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,Q6tueqas5yuI8NKJBDl3,2026-12-14 15:30,expense,Ăn uống,35000.0,Tiền mặt,Trà sữa buổi chiều
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,GGeFdEjO3AokHOfRLPOY,2026-12-14 12:15,expense,Ăn uống,65000.0,Tiền mặt,Cơm trưa cùng nhóm
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,kq2Jios4AZ87A6I4MgKZ,2026-12-14 08:30,expense,Ăn uống,45000.0,Tiền mặt,Cà phê học bài
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,8YcKpud7zzoiMGDWZMm1,2026-12-13 17:45,expense,Di chuyển,120000.0,Tiền mặt,Đổ xăng xe máy
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,IPz2vqPk1FZewCQ0ep8d,2026-12-12 14:20,expense,Giáo dục,480000.0,Tài khoản ngân hàng,Mua sách lập trình Kotlin
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,xAYJCdQOtFuUwN1dmznC,2026-12-10 10:00,expense,Hóa đơn,850000.0,Tài khoản ngân hàng,Tiền điện nước & Internet
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,EmjhCurrwy3n9RXE75f8,2026-12-08 16:10,expense,Mua sắm,620000.0,Tài khoản ngân hàng,Mua áo khoác & đồ dùng
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,TVij1bMgVG3CUzswBKCQ,2026-12-06 19:00,expense,Giải trí,240000.0,Tiền mặt,Xem phim cuối tuần
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,7qtJE8cLRhr30Ml4IgXK,2026-12-05 14:30,income,Thưởng,1500000.0,Tài khoản ngân hàng,Thưởng hoàn thành dự án
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,PulhkFQrs3b1avfEldWl,2026-12-01 09:00,income,Lương,12500000.0,Tài khoản ngân hàng,Lương tháng hiện tại
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,7gsylznTjfUQc42NkpoC,2026-11-16 15:00,expense,Mua sắm,780000.0,Tài khoản ngân hàng,Mua sắm cá nhân
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,6juv6Z7WIWXDwNRp400L,2026-11-11 18:00,expense,Ăn uống,1450000.0,Tiền mặt,Chi phí ăn uống tháng
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,nhssiE2ZtQQsrfCAlB2K,2026-11-07 10:00,expense,Hóa đơn,920000.0,Tài khoản ngân hàng,Hóa đơn sinh hoạt
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,xcFmKcrhUYFJGCVikPuj,2026-11-02 09:00,income,Lương,11000000.0,Tài khoản ngân hàng,Lương tháng trước
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,DMu3oppkm2thmeUOynLh,2026-10-13 12:00,expense,Ăn uống,3900000.0,Tiền mặt,Chi tiêu sinh hoạt
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,Wdj7ICbLd3zAMG2iMLy1,2026-10-03 09:00,income,Lương,10500000.0,Tài khoản ngân hàng,Lương cơ bản
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,FWJMn8pjE9OLEJpCA8DE,2026-09-10 17:00,expense,Di chuyển,3200000.0,Tiền mặt,Chi tiêu ăn uống & đi lại
+U6yq1wmCAQhsDkANb5egLj4twpb2,thang22ns066,9LbXYha9DZXfteaQRqHd,2026-09-04 09:00,income,Thu nhập,9800000.0,Tài khoản ngân hàng,Thu nhập dự án freelance

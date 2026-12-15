@@ -1,0 +1,448 @@
+{
+  "project_id": "giuakydidong",
+  "exported_at": "2026-12-15T11:30:18",
+  "collections": {
+    "users": {
+      "U6yq1wmCAQhsDkANb5egLj4twpb2": {
+        "themeColor": "#10B981",
+        "avatarBase64": null,
+        "language": "vi",
+        "initialBalance": 5000000.0,
+        "currency": "VND",
+        "notificationOn": true,
+        "fullName": "Lưu Như Thắng",
+        "createdAt": 1797308804117,
+        "username": "thang22ns066",
+        "email": "luunhuthang@vku.udn.vn",
+        "_subcollections": {
+          "categories": {
+            "2vB8qgAC39h5UPkFSwyx": {
+              "iconEmoji": "💼",
+              "name": "Thu nhập",
+              "type": "income",
+              "nameEn": "Income",
+              "isDefault": true,
+              "color": "#8BC34A"
+            },
+            "4MTIyZUpLssRWqJKsdmp": {
+              "nameEn": "Salary",
+              "isDefault": true,
+              "color": "#22CC00",
+              "iconEmoji": "💰",
+              "name": "Lương",
+              "type": "income"
+            },
+            "5f2npVMaVTqpg6hBlPeY": {
+              "color": "#FF8C00",
+              "nameEn": "Food & Dining",
+              "iconEmoji": "🍜",
+              "name": "Ăn uống",
+              "type": "expense",
+              "isDefault": true
+            },
+            "8691TZJKrUmw6yOx16W1": {
+              "iconEmoji": "💡",
+              "nameEn": "Other",
+              "type": "income",
+              "name": "Khác",
+              "color": "#607D8B",
+              "isDefault": true
+            },
+            "KkurnMpqxbD5ScgIQjFS": {
+              "iconEmoji": "🎁",
+              "color": "#4CAF50",
+              "isDefault": true,
+              "nameEn": "Bonus",
+              "name": "Thưởng",
+              "type": "income"
+            },
+            "LHNtPWHb6s9ALp3FRlLr": {
+              "iconEmoji": "🛒",
+              "nameEn": "Shopping",
+              "isDefault": true,
+              "color": "#E91E63",
+              "name": "Mua sắm",
+              "type": "expense"
+            },
+            "MLpr8lQ3NY4lQwyYrIkr": {
+              "isDefault": true,
+              "color": "#3F51B5",
+              "type": "expense",
+              "name": "Giáo dục",
+              "iconEmoji": "📚",
+              "nameEn": "Education"
+            },
+            "OBYFwnWCzH9S5LaS9mxR": {
+              "iconEmoji": "📈",
+              "nameEn": "Investment",
+              "color": "#00BCD4",
+              "type": "income",
+              "name": "Đầu tư",
+              "isDefault": true
+            },
+            "QuroHIv3tqPg4womYgoK": {
+              "color": "#E91E63",
+              "iconEmoji": "🎁",
+              "type": "expense",
+              "name": "Quà tặng",
+              "nameEn": "Gifts",
+              "isDefault": true
+            },
+            "Ue3jrvL0nrHoVidrwgwY": {
+              "iconEmoji": "⚡",
+              "color": "#FFC107",
+              "isDefault": true,
+              "name": "Hóa đơn",
+              "type": "expense",
+              "nameEn": "Bills"
+            },
+            "ZdJWCfrYvuGseEZBSR2u": {
+              "iconEmoji": "🏋",
+              "nameEn": "Exercise",
+              "color": "#FF5722",
+              "isDefault": true,
+              "name": "Tập thể dục",
+              "type": "expense"
+            },
+            "bipJmvO8Y4AdQutMKxt7": {
+              "isDefault": true,
+              "nameEn": "Transport",
+              "color": "#2196F3",
+              "iconEmoji": "🚗",
+              "type": "expense",
+              "name": "Di chuyển"
+            },
+            "kF5VXXxPaDLp7okRikdW": {
+              "color": "#9C27B0",
+              "iconEmoji": "🎮",
+              "isDefault": true,
+              "nameEn": "Entertainment",
+              "name": "Giải trí",
+              "type": "expense"
+            },
+            "mOCtu3P554ZpoYufdRbf": {
+              "isDefault": true,
+              "nameEn": "Other",
+              "color": "#607D8B",
+              "iconEmoji": "💡",
+              "type": "expense",
+              "name": "Khác"
+            },
+            "ysGXGUNofQLM4KOargz0": {
+              "color": "#00BCD4",
+              "isDefault": true,
+              "type": "expense",
+              "name": "Du lịch",
+              "nameEn": "Travel",
+              "iconEmoji": "✈"
+            },
+            "zIE1goPAdLlkJmyo0o0n": {
+              "name": "Sức khỏe",
+              "type": "expense",
+              "iconEmoji": "🏥",
+              "color": "#F44336",
+              "nameEn": "Health",
+              "isDefault": true
+            }
+          },
+          "wallets": {
+            "bank": {
+              "balance": 3000000.0,
+              "isDefault": false,
+              "iconEmoji": "🏦",
+              "type": "bank",
+              "name": "Tài khoản ngân hàng"
+            },
+            "cash": {
+              "iconEmoji": "💵",
+              "balance": 2000000.0,
+              "isDefault": true,
+              "type": "cash",
+              "name": "Tiền mặt"
+            }
+          },
+          "monthly_balances": {
+            "2026_09": {
+              "accountBalance": 3000000,
+              "cashBalance": 2000000,
+              "year": 2026,
+              "month": 9
+            },
+            "2026_10": {
+              "month": 10,
+              "year": 2026,
+              "cashBalance": 2000000,
+              "accountBalance": 3000000
+            },
+            "2026_11": {
+              "month": 11,
+              "year": 2026,
+              "cashBalance": 2000000,
+              "accountBalance": 3000000
+            },
+            "2026_12": {
+              "accountBalance": 3000000,
+              "month": 12,
+              "cashBalance": 2000000,
+              "year": 2026
+            }
+          },
+          "transactions": {
+            "6juv6Z7WIWXDwNRp400L": {
+              "type": "expense",
+              "emoji": "🍜",
+              "walletName": "Tiền mặt",
+              "categoryId": "5f2npVMaVTqpg6hBlPeY",
+              "categoryName": "Ăn uống",
+              "walletId": "cash",
+              "amount": 1450000.0,
+              "transactionDate": 1794394800000,
+              "note": "Chi phí ăn uống tháng",
+              "updatedAt": 1797308804117,
+              "createdAt": 1797308804117,
+              "iconColorHex": "#FF8C00"
+            },
+            "7gsylznTjfUQc42NkpoC": {
+              "amount": 780000.0,
+              "transactionDate": 1794816000000,
+              "emoji": "🛒",
+              "note": "Mua sắm cá nhân",
+              "iconColorHex": "#E91E63",
+              "walletId": "bank",
+              "createdAt": 1797308804117,
+              "updatedAt": 1797308804117,
+              "categoryId": "LHNtPWHb6s9ALp3FRlLr",
+              "walletName": "Tài khoản ngân hàng",
+              "categoryName": "Mua sắm",
+              "type": "expense"
+            },
+            "7qtJE8cLRhr30Ml4IgXK": {
+              "walletName": "Tài khoản ngân hàng",
+              "categoryId": "KkurnMpqxbD5ScgIQjFS",
+              "walletId": "bank",
+              "transactionDate": 1796455800000,
+              "emoji": "🎁",
+              "note": "Thưởng hoàn thành dự án",
+              "iconColorHex": "#4CAF50",
+              "amount": 1500000.0,
+              "categoryName": "Thưởng",
+              "createdAt": 1797308804117,
+              "updatedAt": 1797308804117,
+              "type": "income"
+            },
+            "8YcKpud7zzoiMGDWZMm1": {
+              "walletName": "Tiền mặt",
+              "categoryId": "bipJmvO8Y4AdQutMKxt7",
+              "categoryName": "Di chuyển",
+              "type": "expense",
+              "transactionDate": 1797158700000,
+              "iconColorHex": "#2196F3",
+              "createdAt": 1797308804117,
+              "updatedAt": 1797308804117,
+              "note": "Đổ xăng xe máy",
+              "emoji": "🚗",
+              "amount": 120000.0,
+              "walletId": "cash"
+            },
+            "9LbXYha9DZXfteaQRqHd": {
+              "amount": 9800000.0,
+              "transactionDate": 1788487200000,
+              "type": "income",
+              "emoji": "💼",
+              "updatedAt": 1797308804117,
+              "createdAt": 1797308804117,
+              "walletId": "bank",
+              "categoryName": "Thu nhập",
+              "note": "Thu nhập dự án freelance",
+              "iconColorHex": "#8BC34A",
+              "walletName": "Tài khoản ngân hàng",
+              "categoryId": "2vB8qgAC39h5UPkFSwyx"
+            },
+            "DMu3oppkm2thmeUOynLh": {
+              "amount": 3900000.0,
+              "type": "expense",
+              "emoji": "🍜",
+              "iconColorHex": "#FF8C00",
+              "transactionDate": 1791867600000,
+              "categoryName": "Ăn uống",
+              "categoryId": "5f2npVMaVTqpg6hBlPeY",
+              "walletName": "Tiền mặt",
+              "createdAt": 1797308804117,
+              "updatedAt": 1797308804117,
+              "note": "Chi tiêu sinh hoạt",
+              "walletId": "cash"
+            },
+            "EmjhCurrwy3n9RXE75f8": {
+              "type": "expense",
+              "categoryName": "Mua sắm",
+              "amount": 620000.0,
+              "walletName": "Tài khoản ngân hàng",
+              "categoryId": "LHNtPWHb6s9ALp3FRlLr",
+              "emoji": "🛒",
+              "walletId": "bank",
+              "createdAt": 1797308804117,
+              "updatedAt": 1797308804117,
+              "note": "Mua áo khoác & đồ dùng",
+              "iconColorHex": "#E91E63",
+              "transactionDate": 1796721000000
+            },
+            "FWJMn8pjE9OLEJpCA8DE": {
+              "categoryId": "bipJmvO8Y4AdQutMKxt7",
+              "walletName": "Tiền mặt",
+              "note": "Chi tiêu ăn uống & đi lại",
+              "walletId": "cash",
+              "transactionDate": 1789034400000,
+              "iconColorHex": "#2196F3",
+              "type": "expense",
+              "categoryName": "Di chuyển",
+              "createdAt": 1797308804117,
+              "updatedAt": 1797308804117,
+              "emoji": "🚗",
+              "amount": 3200000.0
+            },
+            "GGeFdEjO3AokHOfRLPOY": {
+              "note": "Cơm trưa cùng nhóm",
+              "transactionDate": 1797225300000,
+              "categoryName": "Ăn uống",
+              "amount": 65000.0,
+              "emoji": "🍜",
+              "createdAt": 1797308804117,
+              "walletId": "cash",
+              "type": "expense",
+              "updatedAt": 1797308804117,
+              "iconColorHex": "#FF8C00",
+              "categoryId": "5f2npVMaVTqpg6hBlPeY",
+              "walletName": "Tiền mặt"
+            },
+            "IPz2vqPk1FZewCQ0ep8d": {
+              "walletId": "bank",
+              "iconColorHex": "#3F51B5",
+              "note": "Mua sách lập trình Kotlin",
+              "walletName": "Tài khoản ngân hàng",
+              "categoryId": "MLpr8lQ3NY4lQwyYrIkr",
+              "createdAt": 1797308804117,
+              "updatedAt": 1797308804117,
+              "categoryName": "Giáo dục",
+              "type": "expense",
+              "transactionDate": 1797060000000,
+              "amount": 480000.0,
+              "emoji": "📚"
+            },
+            "PulhkFQrs3b1avfEldWl": {
+              "walletName": "Tài khoản ngân hàng",
+              "categoryId": "4MTIyZUpLssRWqJKsdmp",
+              "type": "income",
+              "categoryName": "Lương",
+              "transactionDate": 1796090400000,
+              "walletId": "bank",
+              "note": "Lương tháng hiện tại",
+              "emoji": "💰",
+              "amount": 12500000.0,
+              "createdAt": 1797308804117,
+              "updatedAt": 1797308804117,
+              "iconColorHex": "#22CC00"
+            },
+            "Q6tueqas5yuI8NKJBDl3": {
+              "walletId": "cash",
+              "categoryName": "Ăn uống",
+              "type": "expense",
+              "transactionDate": 1797237000000,
+              "amount": 35000.0,
+              "updatedAt": 1797308804117,
+              "createdAt": 1797308804117,
+              "iconColorHex": "#FF8C00",
+              "walletName": "Tiền mặt",
+              "categoryId": "5f2npVMaVTqpg6hBlPeY",
+              "note": "Trà sữa buổi chiều",
+              "emoji": "🍜"
+            },
+            "TVij1bMgVG3CUzswBKCQ": {
+              "walletId": "cash",
+              "categoryName": "Giải trí",
+              "amount": 240000.0,
+              "transactionDate": 1796558400000,
+              "emoji": "🎮",
+              "note": "Xem phim cuối tuần",
+              "updatedAt": 1797308804117,
+              "createdAt": 1797308804117,
+              "iconColorHex": "#9C27B0",
+              "categoryId": "kF5VXXxPaDLp7okRikdW",
+              "walletName": "Tiền mặt",
+              "type": "expense"
+            },
+            "Wdj7ICbLd3zAMG2iMLy1": {
+              "emoji": "💰",
+              "transactionDate": 1790992800000,
+              "createdAt": 1797308804117,
+              "updatedAt": 1797308804117,
+              "categoryName": "Lương",
+              "type": "income",
+              "amount": 10500000.0,
+              "note": "Lương cơ bản",
+              "walletId": "bank",
+              "iconColorHex": "#22CC00",
+              "categoryId": "4MTIyZUpLssRWqJKsdmp",
+              "walletName": "Tài khoản ngân hàng"
+            },
+            "kq2Jios4AZ87A6I4MgKZ": {
+              "walletName": "Tiền mặt",
+              "categoryId": "5f2npVMaVTqpg6hBlPeY",
+              "iconColorHex": "#FF8C00",
+              "transactionDate": 1797211800000,
+              "walletId": "cash",
+              "type": "expense",
+              "amount": 45000.0,
+              "emoji": "🍜",
+              "categoryName": "Ăn uống",
+              "note": "Cà phê học bài",
+              "updatedAt": 1797308804117,
+              "createdAt": 1797308804117
+            },
+            "nhssiE2ZtQQsrfCAlB2K": {
+              "categoryName": "Hóa đơn",
+              "createdAt": 1797308804117,
+              "updatedAt": 1797308804117,
+              "walletName": "Tài khoản ngân hàng",
+              "categoryId": "Ue3jrvL0nrHoVidrwgwY",
+              "note": "Hóa đơn sinh hoạt",
+              "iconColorHex": "#FFC107",
+              "transactionDate": 1794020400000,
+              "walletId": "bank",
+              "emoji": "⚡",
+              "type": "expense",
+              "amount": 920000.0
+            },
+            "xAYJCdQOtFuUwN1dmznC": {
+              "categoryName": "Hóa đơn",
+              "emoji": "⚡",
+              "note": "Tiền điện nước & Internet",
+              "walletName": "Tài khoản ngân hàng",
+              "categoryId": "Ue3jrvL0nrHoVidrwgwY",
+              "transactionDate": 1796871600000,
+              "amount": 850000.0,
+              "createdAt": 1797308804117,
+              "updatedAt": 1797308804117,
+              "walletId": "bank",
+              "iconColorHex": "#FFC107",
+              "type": "expense"
+            },
+            "xcFmKcrhUYFJGCVikPuj": {
+              "categoryName": "Lương",
+              "note": "Lương tháng trước",
+              "createdAt": 1797308804117,
+              "updatedAt": 1797308804117,
+              "emoji": "💰",
+              "type": "income",
+              "walletName": "Tài khoản ngân hàng",
+              "categoryId": "4MTIyZUpLssRWqJKsdmp",
+              "iconColorHex": "#22CC00",
+              "transactionDate": 1793584800000,
+              "walletId": "bank",
+              "amount": 11000000.0
+            }
+          }
+        }
+      }
+    }
+  }
+}
